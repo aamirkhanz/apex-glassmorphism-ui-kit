@@ -1,6 +1,6 @@
 /*
- * Glassmorphism UI Kit for Oracle APEX Universal Theme 1.0.3: light and dark mode
- * TechRevX, MIT License - https://github.com/aamirkhanz/apex-glassmorphism-ui-kit
+ * Glassmorphism UI Kit for Oracle APEX Universal Theme 1.0.4: light and dark mode
+ * Aamir Sohail, MIT License - https://github.com/aamirkhanz/apex-glassmorphism-ui-kit
  *
  * The look is in glassmorphism.css; this file only switches between light and dark. Without it the kit stays light,
  * or follows a class you set yourself: <html class="gm-dark"> for dark.
